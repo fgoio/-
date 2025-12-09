@@ -7,16 +7,16 @@ const routes = [
     component: () => import('../views/Home.vue'),
     meta: {
       title: '首页 - 鱼皮AI超级智能体应用平台',
-      description: '鱼皮AI超级智能体应用平台提供AI恋爱大师和AI超级智能体服务，满足您的各种AI对话需求'
+      description: '鱼皮AI超级智能体应用平台提供AI求职辅导大师和AI超级智能体服务，满足您的各种AI对话需求'
     }
   },
   {
-    path: '/love-master',
-    name: 'LoveMaster',
-    component: () => import('../views/LoveMaster.vue'),
+    path: '/job-coach',
+    name: 'JobCoach',
+    component: () => import('../views/JobCoach.vue'),
     meta: {
-      title: 'AI恋爱大师 - 鱼皮AI超级智能体应用平台',
-      description: 'AI恋爱大师是鱼皮AI超级智能体应用平台的专业情感顾问，帮你解答各种恋爱问题，提供情感建议'
+      title: 'AI求职辅导大师 - 鱼皮AI超级智能体应用平台',
+      description: 'AI求职辅导大师是鱼皮AI超级智能体应用平台的专业求职顾问，帮你优化简历、准备面试、规划职业发展'
     }
   },
   {

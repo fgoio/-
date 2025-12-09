@@ -9,12 +9,12 @@
     </div>
     
     <div class="apps-container">
-      <div class="app-card" @click="navigateTo('/love-master')">
+      <div class="app-card" @click="navigateTo('/job-coach')">
         <div class="card-glow"></div>
-        <div class="app-icon love-icon">❤️</div>
+        <div class="app-icon career-icon">💼</div>
         <div class="app-info">
-          <div class="app-title">AI恋爱大师</div>
-          <div class="app-desc">智能情感顾问，帮你解答恋爱烦恼</div>
+          <div class="app-title">AI求职辅导大师</div>
+          <div class="app-desc">智能求职顾问，帮你优化简历、准备面试</div>
         </div>
         <div class="app-button">
           <span class="btn-text">立即体验</span>
@@ -265,6 +265,11 @@ const navigateTo = (path) => {
 .love-icon {
   background: linear-gradient(135deg, #ff007a, #ff5722);
   box-shadow: 0 0 20px rgba(255, 0, 122, 0.5);
+}
+
+.career-icon {
+  background: linear-gradient(135deg, #4caf50, #2196f3);
+  box-shadow: 0 0 20px rgba(76, 175, 80, 0.5);
 }
 
 .robot-icon {

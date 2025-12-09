@@ -1,9 +1,9 @@
 package com.yupi.yuaiagent.tools;
 
+import com.yupi.yuaiagent.tools.model.ToolResult;
+import com.yupi.yuaiagent.tools.tool.TerminalOperationTool;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
-
-import static org.junit.jupiter.api.Assertions.*;
 
 class TerminalOperationToolTest {
 
@@ -11,7 +11,9 @@ class TerminalOperationToolTest {
     void executeTerminalCommand() {
         TerminalOperationTool terminalOperationTool = new TerminalOperationTool();
         String command = "dir";
-        String result = terminalOperationTool.executeTerminalCommand(command);
+        ToolResult result = terminalOperationTool.executeTerminalCommand(command);
         Assertions.assertNotNull(result);
+        Assertions.assertEquals("success", result.getStatus());
+        Assertions.assertNotNull(result.getOutput());
     }
 }

@@ -2,12 +2,9 @@
   "mcpServers": {
     "amap-maps": {
       "command": "npx.cmd",
-      "args": [
-        "-y",
-        "@amap/amap-maps-mcp-server"
-      ],
+      "args": ["-y", "@amap/amap-maps-mcp-server"],
       "env": {
-        "AMAP_MAPS_API_KEY": "你的 API Key"
+        "AMAP_MAPS_API_KEY": "2342f1a9d4e794ad9344644e7096b3e1"
       }
     },
     "yu-image-search-mcp-server": {
@@ -20,6 +17,29 @@
         "yu-image-search-mcp-server/target/yu-image-search-mcp-server-0.0.1-SNAPSHOT.jar"
       ],
       "env": {}
+    },
+    "weather": {
+      "command": "npx",
+      "args": ["-y", "@h1deya/mcp-server-weather"],
+      "env": {}
+    },
+    "github-remote": {
+      "command": "curl",  // 仅占位，远程模式核心是url和headers
+      "args": [],
+      "env": {},
+      "type": "http",  // 标识为HTTP远程服务器（关键）
+      "url": "https://api.githubcopilot.com/mcp/",
+      "headers": {
+        "Authorization": "Bearer ${env:GITHUB_MCP_PAT}"  // 动态读取PAT
+      },
+      "inputs": [
+        {
+          "type": "promptString",
+          "id": "github_mcp_pat",
+          "description": "GitHub Personal Access Token",
+          "password": true  // 隐藏输入的令牌
+        }
+      ]
     }
   }
 }

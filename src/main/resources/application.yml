@@ -3,15 +3,15 @@ spring:
     name: yu-ai-agent
   profiles:
     active: local
-# 临时注释掉，便于大家开发调试和部署（实际填写 PgVector 数据库信息）
-#  datasource:
-#    url: xxx
-#    username: root
-#    password: 123456
+  # 临时注释掉，便于大家开发调试和部署（实际填写 PgVector 数据库信息）
+  #  datasource:
+  #    url: xxx
+  #    username: root
+  #    password: 123456
   ai:
     dashscope:
       # 需要替换为你自己的 key
-      api-key: your-api-key
+      api-key: sk-b10d6525f8fd4b659f1fd2e297270b9e
       chat:
         options:
           model: qwen-plus
@@ -48,8 +48,8 @@ springdoc:
   api-docs:
     path: /v3/api-docs
   group-configs:
-    - group: 'default'
-      paths-to-match: '/**'
+    - group: "AI 接口分组"
+      paths-to-match: "/**"
       packages-to-scan: com.yupi.yuaiagent.controller
 # knife4j config
 knife4j:

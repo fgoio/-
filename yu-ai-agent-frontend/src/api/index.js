@@ -49,6 +49,11 @@ export const chatWithLoveApp = (message, chatId) => {
   return connectSSE('/ai/love_app/chat/sse', { message, chatId })
 }
 
+// AI求职辅导大师聊天
+export const chatWithJobCoach = (message, chatId) => {
+  return connectSSE('/ai/job_coach/chat/sse', { message, chatId })
+}
+
 // AI超级智能体聊天
 export const chatWithManus = (message) => {
   return connectSSE('/ai/manus/chat', { message })
@@ -56,5 +61,6 @@ export const chatWithManus = (message) => {
 
 export default {
   chatWithLoveApp,
+  chatWithJobCoach,
   chatWithManus
 } 
