@@ -31,8 +31,6 @@ public class MCPToolRegistration {
         return new ArrayList<>();
     }
 
-
-
     /**
      * 将MCP工具转换为ToolWrapper列表
      * 
